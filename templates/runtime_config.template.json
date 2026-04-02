@@ -1,0 +1,26 @@
+{
+  "browser": {
+    "mode": "cdp",
+    "cdpUrl": "http://127.0.0.1:18800",
+    "launchOptions": {
+      "headless": false
+    }
+  },
+  "runtime": {
+    "submitMode": "auto-submit",
+    "navigationTimeoutMs": 30000,
+    "actionTimeoutMs": 15000,
+    "postSubmitDelayMs": 4000,
+    "maxRecoveryAttempts": 2,
+    "artifactPolicy": "on-error-or-submit",
+    "runsDir": "~/.job-apply-agent/runs",
+    "artifactsDir": "~/.job-apply-agent/artifacts",
+    "humanMemoryPath": "~/.job-apply-agent/human-confirmed-memory.jsonl"
+  },
+  "optionalAgentAssist": {
+    "enabled": false,
+    "gatewayUrl": "http://127.0.0.1:18789",
+    "authToken": "",
+    "model": "openai-codex/gpt-5.4"
+  }
+}

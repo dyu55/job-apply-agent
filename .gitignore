@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.turbo/
+coverage/
+artifacts/
+runs/
+*.log
+*.tsbuildinfo
+*.png
+batch_*.json
+run.mjs
+
+# Local user data
+profile.json
+answers.json
+resume_profiles.json
+experience_matrix.json
+authorization_policy.json
+runtime_config.json
+state.json
+links_queue.json
+config.json
+config.example.json
+profile.template.json
+answers.template.json
+resume_profiles.template.json
+
+# Recommended external config root
+.job-apply-agent/

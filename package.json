@@ -1,0 +1,30 @@
+{
+  "name": "job-apply-agent",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Skill-first open-source job apply agent with a reusable TypeScript + Playwright core.",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/cli",
+    "packages/skill-openclaw"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json",
+    "check": "tsc -b tsconfig.json --pretty false",
+    "test": "npm run build --silent && vitest run",
+    "test:watch": "vitest",
+    "apply": "npm run build --silent && node packages/cli/dist/index.js apply-one",
+    "apply-one": "npm run build --silent && node packages/cli/dist/index.js apply-one",
+    "apply-batch": "npm run build --silent && node packages/cli/dist/index.js apply-batch",
+    "review": "npm run build --silent && node packages/cli/dist/index.js review",
+    "replay": "npm run build --silent && node packages/cli/dist/index.js replay",
+    "doctor": "npm run build --silent && node packages/cli/dist/index.js doctor"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

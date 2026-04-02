@@ -1,0 +1,18 @@
+{
+  "countries": {
+    "US": {
+      "authorizedToWork": false,
+      "requiresSponsorshipNow": false,
+      "requiresSponsorshipFuture": false,
+      "citizenshipStatus": "",
+      "permanentResident": false
+    },
+    "CA": {
+      "authorizedToWork": false,
+      "requiresSponsorshipNow": false,
+      "requiresSponsorshipFuture": false,
+      "citizenshipStatus": "",
+      "permanentResident": false
+    }
+  }
+}

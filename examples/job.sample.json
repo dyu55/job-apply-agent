@@ -1,0 +1,27 @@
+{
+  "id": "job-001",
+  "sourcePlatform": "linkedin",
+  "applicationPlatform": "linkedin",
+  "sourceUrl": "https://www.linkedin.com/jobs/view/12345",
+  "jobUrl": "https://www.linkedin.com/jobs/view/12345",
+  "title": "Software Engineer",
+  "company": "Example Corp",
+  "location": "Toronto, ON",
+  "countryCode": "CA",
+  "applyUrl": "https://www.linkedin.com/jobs/view/12345",
+  "employmentType": "full-time",
+  "workMode": "hybrid",
+  "descriptionText": "Backend Java role with TypeScript and AWS.",
+  "applicationPolicy": {
+    "submitMode": "auto",
+    "allowExternalRedirect": false,
+    "maxSteps": 8
+  },
+  "resumeHint": {
+    "preferredProfileId": "default",
+    "keywords": ["java", "backend"]
+  },
+  "metadata": {
+    "source": "manual"
+  }
+}

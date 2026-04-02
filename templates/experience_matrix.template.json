@@ -1,0 +1,23 @@
+{
+  "years_by_skill": {
+    "java": 0,
+    "spring": 0,
+    "spring_boot": 0,
+    "javascript": 0,
+    "typescript": 0,
+    "react": 0,
+    "node": 0,
+    "aws": 0,
+    "docker": 0,
+    "sql": 0
+  },
+  "years_by_domain": {
+    "backend": 0,
+    "frontend": 0,
+    "fullstack": 0
+  },
+  "years_total_professional": 0,
+  "management_years": 0,
+  "last_used_by_skill": {},
+  "capability_flags": {}
+}

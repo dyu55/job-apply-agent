@@ -1,0 +1,16 @@
+{
+  "name": "@job-apply-agent/cli",
+  "version": "0.2.0",
+  "type": "module",
+  "bin": {
+    "job-apply-agent": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@job-apply-agent/core": "file:../core"
+  }
+}
